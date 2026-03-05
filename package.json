@@ -1,0 +1,23 @@
+{
+  "name": "e2e-harness",
+  "version": "1.0.0",
+  "description": "CLI E2E test harness for running YAML-defined test scenarios",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "e2e-harness": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "npx tsc",
+    "test": "node --test tests/unit/",
+    "e2e": "node dist/cli.js run tests/e2e/"
+  },
+  "dependencies": {
+    "js-yaml": "4.1.0"
+  },
+  "devDependencies": {
+    "typescript": "5.3.3",
+    "@types/node": "20.11.0",
+    "@types/js-yaml": "4.0.9"
+  }
+}

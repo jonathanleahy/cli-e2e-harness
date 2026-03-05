@@ -1,0 +1,7 @@
+name: "regex matching"
+command: "sh"
+args: ["-c", "echo 'count: 42'"]
+assertions:
+  exitCode: 0
+  stdout:
+    matches: "count: \\d+"

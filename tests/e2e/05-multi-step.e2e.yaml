@@ -1,0 +1,14 @@
+name: "multi-step workflow"
+steps:
+  - command: "sh"
+    args: ["-c", "echo step1 > step1.txt && echo step1"]
+    assertions:
+      exitCode: 0
+      stdout:
+        contains: ["step1"]
+  - command: "sh"
+    args: ["-c", "cat step1.txt"]
+    assertions:
+      exitCode: 0
+      stdout:
+        contains: ["step1"]

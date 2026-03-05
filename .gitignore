@@ -1,0 +1,8 @@
+dist/
+build/
+node_modules/
+vendor/
+package-lock.json
+*.woff
+*.woff2
+*.ttf

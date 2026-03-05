@@ -1,0 +1,9 @@
+name: "environment variables"
+command: "sh"
+args: ["-c", "echo MY_TEST_VAR=$MY_TEST_VAR"]
+env:
+  MY_TEST_VAR: "hello-env"
+assertions:
+  exitCode: 0
+  stdout:
+    contains: ["MY_TEST_VAR=hello-env"]

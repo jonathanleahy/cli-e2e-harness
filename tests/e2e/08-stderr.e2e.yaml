@@ -1,0 +1,7 @@
+name: "stderr assertions"
+command: "sh"
+args: ["-c", "echo 'warning: deprecated' >&2"]
+assertions:
+  exitCode: 0
+  stderr:
+    contains: ["warning:", "deprecated"]

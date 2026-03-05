@@ -1,0 +1,8 @@
+name: "fast process under timeout"
+command: "sh"
+args: ["-c", "echo fast"]
+timeout: 5000
+assertions:
+  exitCode: 0
+  stdout:
+    contains: ["fast"]

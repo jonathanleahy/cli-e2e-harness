@@ -1,0 +1,10 @@
+name: "echo basic output"
+command: "sh"
+args: ["-c", "echo hello world"]
+assertions:
+  exitCode: 0
+  stdout:
+    contains: ["hello", "world"]
+    equals: "hello world"
+  stderr:
+    empty: true

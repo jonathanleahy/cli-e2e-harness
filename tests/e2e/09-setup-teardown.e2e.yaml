@@ -1,0 +1,9 @@
+name: "setup and teardown"
+command: "cat"
+args: ["setup-data.txt"]
+setup: "echo initialized > setup-data.txt"
+teardown: "rm -f setup-data.txt"
+assertions:
+  exitCode: 0
+  stdout:
+    contains: ["initialized"]

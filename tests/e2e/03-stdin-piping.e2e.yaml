@@ -1,0 +1,8 @@
+name: "stdin piping"
+command: "sh"
+args: ["-c", "cat"]
+stdin: "piped input data"
+assertions:
+  exitCode: 0
+  stdout:
+    contains: ["piped input data"]

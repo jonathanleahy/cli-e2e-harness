@@ -1,0 +1,27 @@
+$ npx tsc --noEmit
+(no errors)
+
+$ node --test tests/unit/*.test.js
+# tests 120
+# suites 40
+# pass 120
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 753
+
+$ node dist/cli.js run tests/e2e/
+TAP version 13
+1..10
+ok 1 - echo basic output
+ok 2 - exit code nonzero
+ok 3 - stdin piping
+ok 4 - fast process under timeout
+ok 5 - multi-step workflow
+ok 6 - environment variables
+ok 7 - json output assertions
+ok 8 - stderr assertions
+ok 9 - setup and teardown
+ok 10 - regex matching
+# passed: 10, failed: 0, total: 10
